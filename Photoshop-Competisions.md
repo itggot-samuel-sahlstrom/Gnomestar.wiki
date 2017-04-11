@@ -9,7 +9,7 @@ Hemsidans målgrupp är i första hand riktad mot folk som har ett intresse inom
 Senarios:
 Anders: Anders är en student på lund som studerar webbdesign. Han har därför att stort intresse för photoshop. Anders har mycket talang men kärnar dåligt trotts den talang har har. Anders dröm är att få designa album, webbsidor och logos till kända artister runt om i världen. Anders behöver ett snabbt sätt att kärna pengar på. Han behöver även lite mer uppmärksamhet för sina arbeten.
 
-Jesper: Jesper har precis gott ur högskolan. Han har börjat söka jobb men får inga svar och vet inte riktigt varför. Han behöver något som han kan använda för att visa företag vad har verkligen går för. Något som han kan använda för att jämföra sina arbeten med andra personer. 
+Jesper: Jesper har precis gått ur högskolan. Han har börjat söka jobb men får inga svar och vet inte riktigt varför. Han behöver något som han kan använda för att visa företag vad har verkligen går för. Något som han kan använda för att jämföra sina arbeten med andra personer. 
 
 Anna: Anna går på gymnasiet och vill bli webbdesigner. Hon är mycket intresserad inom webbdesign och photoshop där hennes dröm är att kunna göra detta på fulltid. Hon behöver därför något som hon kan använda för att träna på och se vad hon går för.
 
